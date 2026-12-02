@@ -247,6 +247,7 @@ addEventListener("chatmsg", function (nick, msg) {
     lastTotalRuns   = 0;
     lastMilestone   = 0;
     sessionRunCount = 0;
+    cbLastAnnounce  = { tick: 0, game: "", by: "" }; // next announce starts a run, even inside the old window
     say("** Run stats have been reset. **");
     return;
   }

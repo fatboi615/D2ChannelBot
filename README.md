@@ -29,7 +29,7 @@
 Leaders just type:  
 `next game is GameName123`
 
-A repeat within 3 seconds (same leader or another) is not a new run. The same game name is ignored; a different name updates the last game and is posted as a correction.
+A repeat within 3 seconds (same leader or another) is not a new run. The same game name is ignored; a different name updates the last game and is posted as a correction. `!reset` clears that window, so the next announce starts a new run.
 
 ## Installation
 1. Copy `ChannelBot.dbj` into your Kolbot folder:  
@@ -90,7 +90,7 @@ Fully updated and improved — March 2026
 
 ## Changelog
 
-**2026-12-02** — Announce cooldown applies to the same leader too: a repeat within 3s with the same game name is ignored, and a different name is a correction that does not increment the run count
+**2026-12-02** — Announce cooldown applies to the same leader too: a repeat within 3s with the same game name is ignored, and a different name is a correction that does not increment the run count. `!reset` clears the cooldown so the next announce starts a new run
 
 **2026-03-26** — Added response delay, leader profile integration, detailed !stats command, run time tracking, and session tracking
 
